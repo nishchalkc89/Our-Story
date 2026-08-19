@@ -3,4 +3,3 @@
 Drop your real photos here using these exact filenames (or update the paths in
 `src/config/birthday.ts` to match whatever you name them):
 
-- `profile.jpg` — her profile picture on the profile-select screen
