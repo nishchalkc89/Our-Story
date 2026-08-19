@@ -1,3 +1,0 @@
-# Photos
-
-Drop your real photos here using these exact filenames (or update the paths in
